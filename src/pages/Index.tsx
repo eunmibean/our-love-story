@@ -50,7 +50,7 @@ const Index = () => {
         <SectionDivider />
         <WeddingFooter />
       </div>
-      <RSVPInitialPopup />
+      {/* <RSVPInitialPopup /> */}
       <LoadingScreen visible={isLoading} />
     </div>
   );
