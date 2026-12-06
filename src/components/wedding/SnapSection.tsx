@@ -60,7 +60,7 @@ const SnapSection = () => {
       {/* Upload button */}
       <div className="flex justify-center mb-4">
         <button
-          disabled=true
+          disabled="true"
           className="w-full max-w-xs py-4 border border-border rounded-lg text-foreground font-medium text-sm transition-all disabled:cursor-not-allowed disabled:opacity-60"
           style={{
             backgroundColor: "#a3bd7a",
