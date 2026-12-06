@@ -11,21 +11,16 @@ const samplePhotos = [
 const SnapSection = () => {
   const { ref, isVisible } = useInView();
   const uploadOpeningTime = new Date("2026-10-10T10:10:00+09:00");
-  const [isUploadEnabled, setIsUploadEnabled] = useState(() => new Date() >= uploadOpeningTime);
-
+  
   useEffect(() => {
-    const updateState = () => {
-      setIsUploadEnabled(new Date() >= uploadOpeningTime);
-    };
-
     updateState();
     const timer = window.setInterval(updateState, 1000);
     return () => window.clearInterval(timer);
   }, []);
 
   const handleUploadClick = () => {
-    if (!isUploadEnabled) return;
-    window.location.href = "https://wedding-photos.minjeong-jongjae.workers.dev/";
+    return;
+    //window.location.href = "https://wedding-photos.minjeong-jongjae.workers.dev/";
   };
 
   return (
