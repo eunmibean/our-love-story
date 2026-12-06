@@ -60,15 +60,14 @@ const SnapSection = () => {
       {/* Upload button */}
       <div className="flex justify-center mb-4">
         <button
-          disabled={!isUploadEnabled}
-          onClick={handleUploadClick}
+          disabled=true
           className="w-full max-w-xs py-4 border border-border rounded-lg text-foreground font-medium text-sm transition-all disabled:cursor-not-allowed disabled:opacity-60"
           style={{
-            backgroundColor: isUploadEnabled ? "#a3bd7a" : "#d9d9d9",
-            color: isUploadEnabled ? "#fff0d0" : "#7a7a7a",
+            backgroundColor: "#a3bd7a",
+            color: "#fff0d0",
           }}
         >
-          {isUploadEnabled ? "사진 업로드" : "10월 10일 10:10부터 가능"}
+          {"사진 업로드"}
         </button>
       </div>
 
