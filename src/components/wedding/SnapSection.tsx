@@ -1,4 +1,3 @@
-import { useEffect, useState } from "react";
 import { useInView } from "@/hooks/useInView";
 import photoAlbum from "@/assets/photo_album.jpg";
 
@@ -10,19 +9,7 @@ const samplePhotos = [
 
 const SnapSection = () => {
   const { ref, isVisible } = useInView();
-  const uploadOpeningTime = new Date("2026-10-10T10:10:00+09:00");
   
-  useEffect(() => {
-    updateState();
-    const timer = window.setInterval(updateState, 1000);
-    return () => window.clearInterval(timer);
-  }, []);
-
-  const handleUploadClick = () => {
-    return;
-    //window.location.href = "https://wedding-photos.minjeong-jongjae.workers.dev/";
-  };
-
   return (
     <section
       ref={ref}
@@ -60,7 +47,8 @@ const SnapSection = () => {
       {/* Upload button */}
       <div className="flex justify-center mb-4">
         <button
-          disabled="true"
+          type="button"
+          disabled
           className="w-full max-w-xs py-4 border border-border rounded-lg text-foreground font-medium text-sm transition-all disabled:cursor-not-allowed disabled:opacity-60"
           style={{
             backgroundColor: "#a3bd7a",
